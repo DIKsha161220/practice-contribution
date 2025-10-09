@@ -18,5 +18,12 @@
 # Introduction of New batch 
 
 - Taniya Kanojiya, `Python`, Programmer Analyst Intern at CepiaLabs.
-- Neelesh Gupta, `JavaScript + SQL`, Programmer Analyst Intern at CepiaLabs
+- Neelesh Gupta, `Javascript + SQL`, Programmer Analyst Intern at CepiaLabs
+ - Diksha  Rode, `Java Developer`, Programmer Analyst Intern at CepiaLabs
+
+
+
+
+
+
 
